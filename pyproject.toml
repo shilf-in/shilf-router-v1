@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-router"
+version = "0.2.0"
+description = "A compact candidate-aware task-to-agent router with abstention"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = ["scikit-learn>=1.4,<2", "joblib>=1.3,<2"]
+
+[project.scripts]
+agent-router-train = "agent_router.train:main"
+
+[tool.setuptools.packages.find]
+include = ["agent_router*"]
